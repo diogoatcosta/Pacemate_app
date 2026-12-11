@@ -1,0 +1,181 @@
+{
+    "data": {
+        "trail": {
+            "id": 3,
+            "name": "Trilho do Castelo",
+            "link": "http://localhost:8000/index.php?r=trail&id=3"
+        },
+        "window": {
+            "date": "2026-12-12",
+            "start": "09:00",
+            "end": "10:00",
+            "duration_min": 60
+        },
+        "overall": "caution",
+        "complete": true,
+        "verdict": {
+            "key": "caution",
+            "title": "Go prepared",
+            "reason": "IPMA yellow warning for the district."
+        },
+        "sunset": "17:06",
+        "latest_safe_start": "15:35",
+        "factors": [
+            {
+                "factor": "official",
+                "label": "Official warnings",
+                "status": "caution",
+                "observed": "yellow warning",
+                "rule": {
+                    "code": "IPMA_Y",
+                    "name": "IPMA yellow warning for the district",
+                    "condition": "IPMA warning yellow or higher for this district",
+                    "level": "caution"
+                },
+                "precaution": "Follow the IPMA warning: check its type, take extra layers and keep the hike short."
+            },
+            {
+                "factor": "rain",
+                "label": "Rain",
+                "status": "ok",
+                "observed": "0 mm",
+                "rule": null,
+                "precaution": null
+            },
+            {
+                "factor": "wind",
+                "label": "Wind",
+                "status": "ok",
+                "observed": "28 km/h",
+                "rule": null,
+                "precaution": null
+            },
+            {
+                "factor": "heat",
+                "label": "Heat",
+                "status": "ok",
+                "observed": "9 °C",
+                "rule": null,
+                "precaution": null
+            },
+            {
+                "factor": "cold",
+                "label": "Cold",
+                "status": "ok",
+                "observed": "6 °C",
+                "rule": null,
+                "precaution": null
+            },
+            {
+                "factor": "daylight",
+                "label": "Daylight",
+                "status": "ok",
+                "observed": "ends 426 min before sunset",
+                "rule": null,
+                "precaution": null
+            },
+            {
+                "factor": "fire",
+                "label": "Fire risk",
+                "status": "ok",
+                "observed": "1/5 Reduced",
+                "rule": null,
+                "precaution": null
+            },
+            {
+                "factor": "trail",
+                "label": "Trail condition",
+                "status": "ok",
+                "observed": "no closure reported",
+                "rule": null,
+                "precaution": null
+            }
+        ],
+        "forecast": {
+            "source": "demo",
+            "available": true,
+            "message": "",
+            "precip_total_mm": 0,
+            "gust_max_kmh": 28,
+            "temp_min_c": 6,
+            "temp_max_c": 9,
+            "hourly": [
+                {
+                    "time": "07:00",
+                    "temp": 6,
+                    "precip": 0,
+                    "gust": 25,
+                    "code": 0,
+                    "prob": 5,
+                    "wind": 15,
+                    "in_window": false,
+                    "description": "Clear sky"
+                },
+                {
+                    "time": "08:00",
+                    "temp": 6.8,
+                    "precip": 0,
+                    "gust": 27,
+                    "code": 0,
+                    "prob": 5,
+                    "wind": 16,
+                    "in_window": false,
+                    "description": "Clear sky"
+                },
+                {
+                    "time": "09:00",
+                    "temp": 7.5,
+                    "precip": 0,
+                    "gust": 28,
+                    "code": 0,
+                    "prob": 5,
+                    "wind": 17,
+                    "in_window": true,
+                    "description": "Clear sky"
+                },
+                {
+                    "time": "10:00",
+                    "temp": 8.1,
+                    "precip": 0,
+                    "gust": 25,
+                    "code": 0,
+                    "prob": 5,
+                    "wind": 15,
+                    "in_window": false,
+                    "description": "Clear sky"
+                },
+                {
+                    "time": "11:00",
+                    "temp": 8.6,
+                    "precip": 0,
+                    "gust": 23,
+                    "code": 0,
+                    "prob": 5,
+                    "wind": 14,
+                    "in_window": false,
+                    "description": "Clear sky"
+                }
+            ]
+        },
+        "sources": {
+            "api": "https://api.open-meteo.com/v1/forecast?latitude=41.1732&longitude=-8.4787&hourly=temperature_2m%2Cprecipitation%2Cwind_gusts_10m%2Cweather_code%2Cprecipitation_probability%2Cwind_speed_10m&wind_speed_unit=kmh&timezone=Europe%2FLisbon&start_date=2026-12-12&end_date=2026-12-12",
+            "page": "https://open-meteo.com/en/docs?latitude=41.1732&longitude=-8.4787&hourly=temperature_2m,precipitation,wind_gusts_10m,weather_code&timezone=Europe%2FLisbon",
+            "ipma": "https://www.ipma.pt/pt/otempo/prev-sam/?p=PTO"
+        },
+        "official": {
+            "source": "demo",
+            "warning_level": 1,
+            "warnings": [
+                {
+                    "type": "Precipitação",
+                    "level": "yellow",
+                    "start": "Sat 06:00",
+                    "end": "Sat 21:00",
+                    "text": "Demo warning"
+                }
+            ],
+            "fire_risk": 1,
+            "message": ""
+        }
+    }
+}

@@ -1,0 +1,258 @@
+{
+    "count": 11,
+    "data": [
+        {
+            "id": 1,
+            "name": "Trilho do Rio Febros",
+            "ref": "PR1 VNG",
+            "region": "Vila Nova de Gaia",
+            "distance_km": 4.3,
+            "elevation_gain_m": 60,
+            "estimated_duration_min": 75,
+            "difficulty": "easy",
+            "loop": false,
+            "start": {
+                "lat": 41.10026,
+                "lon": -8.55777
+            },
+            "end": {
+                "lat": 41.12334,
+                "lon": -8.56917
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=1",
+                "api": "http://localhost:8000/api/v1/trails/1"
+            }
+        },
+        {
+            "id": 10,
+            "name": "Passear Perre II",
+            "ref": "PR16VCT",
+            "region": "Viana do Castelo",
+            "distance_km": 6.4,
+            "elevation_gain_m": 110,
+            "estimated_duration_min": 110,
+            "difficulty": "easy",
+            "loop": true,
+            "start": {
+                "lat": 41.72181,
+                "lon": -8.77946
+            },
+            "end": {
+                "lat": 41.72176,
+                "lon": -8.77985
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=10",
+                "api": "http://localhost:8000/api/v1/trails/10"
+            }
+        },
+        {
+            "id": 7,
+            "name": "Trilho da Preguiça",
+            "ref": "PR10TBR",
+            "region": "Gerês",
+            "distance_km": 3.8,
+            "elevation_gain_m": 300,
+            "estimated_duration_min": 95,
+            "difficulty": "moderate",
+            "loop": true,
+            "start": {
+                "lat": 41.7508,
+                "lon": -8.15404
+            },
+            "end": {
+                "lat": 41.7508,
+                "lon": -8.15404
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=7",
+                "api": "http://localhost:8000/api/v1/trails/7"
+            }
+        },
+        {
+            "id": 2,
+            "name": "Trilho dos Romanos",
+            "ref": "PR2 VLG",
+            "region": "Valongo",
+            "distance_km": 4.1,
+            "elevation_gain_m": 280,
+            "estimated_duration_min": 100,
+            "difficulty": "moderate",
+            "loop": false,
+            "start": {
+                "lat": 41.18439,
+                "lon": -8.48793
+            },
+            "end": {
+                "lat": 41.17295,
+                "lon": -8.47952
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=2",
+                "api": "http://localhost:8000/api/v1/trails/2"
+            }
+        },
+        {
+            "id": 3,
+            "name": "Trilho do Castelo",
+            "ref": "PR3 VLG",
+            "region": "Valongo",
+            "distance_km": 5.8,
+            "elevation_gain_m": 180,
+            "estimated_duration_min": 130,
+            "difficulty": "moderate",
+            "loop": true,
+            "start": {
+                "lat": 41.17323,
+                "lon": -8.47866
+            },
+            "end": {
+                "lat": 41.17323,
+                "lon": -8.47866
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=3",
+                "api": "http://localhost:8000/api/v1/trails/3"
+            }
+        },
+        {
+            "id": 5,
+            "name": "Rota do Ouro Negro",
+            "ref": "PR8ARC",
+            "region": "Arouca",
+            "distance_km": 5.9,
+            "elevation_gain_m": 220,
+            "estimated_duration_min": 140,
+            "difficulty": "moderate",
+            "loop": false,
+            "start": {
+                "lat": 40.89966,
+                "lon": -8.21846
+            },
+            "end": {
+                "lat": 40.87873,
+                "lon": -8.19379
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=5",
+                "api": "http://localhost:8000/api/v1/trails/5"
+            }
+        },
+        {
+            "id": 8,
+            "name": "Trilho da Calcedónia",
+            "ref": "PR1TBR",
+            "region": "Gerês",
+            "distance_km": 6.5,
+            "elevation_gain_m": 400,
+            "estimated_duration_min": 150,
+            "difficulty": "moderate",
+            "loop": true,
+            "start": {
+                "lat": 41.73411,
+                "lon": -8.21142
+            },
+            "end": {
+                "lat": 41.73411,
+                "lon": -8.21142
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=8",
+                "api": "http://localhost:8000/api/v1/trails/8"
+            }
+        },
+        {
+            "id": 4,
+            "name": "Passadiços do Paiva",
+            "ref": "",
+            "region": "Arouca",
+            "distance_km": 8.8,
+            "elevation_gain_m": 270,
+            "estimated_duration_min": 190,
+            "difficulty": "moderate",
+            "loop": false,
+            "start": {
+                "lat": 40.95291,
+                "lon": -8.17691
+            },
+            "end": {
+                "lat": 40.99282,
+                "lon": -8.21153
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=4",
+                "api": "http://localhost:8000/api/v1/trails/4"
+            }
+        },
+        {
+            "id": 6,
+            "name": "Caminho do Carteiro",
+            "ref": "PR6ARC",
+            "region": "Arouca",
+            "distance_km": 6.3,
+            "elevation_gain_m": 590,
+            "estimated_duration_min": 190,
+            "difficulty": "hard",
+            "loop": false,
+            "start": {
+                "lat": 40.88372,
+                "lon": -8.18858
+            },
+            "end": {
+                "lat": 40.86258,
+                "lon": -8.2032
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=6",
+                "api": "http://localhost:8000/api/v1/trails/6"
+            }
+        },
+        {
+            "id": 9,
+            "name": "Caminhos da Senhora da Graça (Bilhó)",
+            "ref": "PR4",
+            "region": "Mondim de Basto",
+            "distance_km": 11,
+            "elevation_gain_m": 610,
+            "estimated_duration_min": 245,
+            "difficulty": "hard",
+            "loop": false,
+            "start": {
+                "lat": 41.40826,
+                "lon": -7.8499
+            },
+            "end": {
+                "lat": 41.41634,
+                "lon": -7.91638
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=9",
+                "api": "http://localhost:8000/api/v1/trails/9"
+            }
+        },
+        {
+            "id": 11,
+            "name": "Trilho dos Dólmens",
+            "ref": "PR4BAO",
+            "region": "Baião",
+            "distance_km": 12.1,
+            "elevation_gain_m": 280,
+            "estimated_duration_min": 220,
+            "difficulty": "hard",
+            "loop": true,
+            "start": {
+                "lat": 41.16761,
+                "lon": -8.05072
+            },
+            "end": {
+                "lat": 41.16761,
+                "lon": -8.05072
+            },
+            "links": {
+                "web": "http://localhost:8000/index.php?r=trail&id=11",
+                "api": "http://localhost:8000/api/v1/trails/11"
+            }
+        }
+    ]
+}

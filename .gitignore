@@ -1,0 +1,15 @@
+# Secrets and local configuration
+config/config.local.php
+src/config.local.php
+.env
+
+# macOS / editors / archives
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+*.zip
+
+# Dependencies and logs
+node_modules/
+*.log

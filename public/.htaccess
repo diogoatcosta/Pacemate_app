@@ -1,0 +1,10 @@
+# Apache (FEUP). Works without mod_rewrite: the API is reached as api.php?route=/...
+DirectoryIndex index.php
+Options -Indexes
+AddDefaultCharset UTF-8
+<IfModule mod_headers.c>
+    # Static files can be cached; pages and the API send their own no-store header.
+    <FilesMatch "\.(css|js|png|svg)$">
+        Header set Cache-Control "public, max-age=300"
+    </FilesMatch>
+</IfModule>

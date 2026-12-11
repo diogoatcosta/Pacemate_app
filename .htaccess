@@ -1,0 +1,5 @@
+# If the whole project folder is uploaded to a web server (FEUP public_html), only public/ may be
+# reachable. This blocks the other folders (source code, SQL, tests, docs, config).
+Options -Indexes
+RedirectMatch 403 ^/(.*/)?(src|config|db|tests|docs|scripts|\.git)(/|$)
+DirectoryIndex public/index.php
